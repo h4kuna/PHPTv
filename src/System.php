@@ -1,12 +1,12 @@
-<?php 
+<?php
 
 namespace PHPTv;
 
 class System extends Repository
 {
     /**
-     * The current used endpoint string 
-     * 
+     * The current used endpoint string
+     *
      * @var string
      */
     protected $tvApiEndpoint = 'system';
@@ -14,7 +14,7 @@ class System extends Repository
     /**
      * Get information about the tv
      */
-    public function getInterfaceInformation() : array
+    public function getInterfaceInformation(): array
     {
         return $this->request('getInterfaceInformation');
     }
@@ -22,16 +22,16 @@ class System extends Repository
     /**
      * Is the tv On / Off
      */
-    public function getPowerStatus() : string
+    public function isOn(): bool
     {
-        return $this->request('getPowerStatus')[0]['status'] ?? 'unknown';
+        return $this->getPowerStatus() === 'active';
     }
 
     /**
      * Is the tv On / Off
      */
-    public function isOn() : bool
+    public function getPowerStatus(): string
     {
-        return $this->getPowerStatus() === 'active';
+        return $this->request('getPowerStatus')[0]['status'] ?? 'unknown';
     }
 }

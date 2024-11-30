@@ -1,14 +1,14 @@
-<?php 
+<?php
 
 namespace PHPTv;
 
-class Repository 
+class Repository
 {
     use ClientAwareTrait;
 
     /**
-     * The current used endpoint string 
-     * 
+     * The current used endpoint string
+     *
      * @var string
      */
     protected $tvApiEndpoint = null;
@@ -16,7 +16,7 @@ class Repository
     /**
      * Get the available service protocols
      */
-    public function request(string $method, array $params = [], $version = '1.0') : array
+    public function request(string $method, array $params = [], $version = '1.0'): array
     {
         return $this->client->requestMethod($this->tvApiEndpoint, $method, $params, $version);
     }

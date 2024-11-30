@@ -1,12 +1,12 @@
-<?php 
+<?php
 
 namespace PHPTv;
 
 class Guide extends Repository
 {
     /**
-     * The current used endpoint string 
-     * 
+     * The current used endpoint string
+     *
      * @var string
      */
     protected $tvApiEndpoint = 'guide';
@@ -14,7 +14,7 @@ class Guide extends Repository
     /**
      * Get the available service protocols
      */
-    public function getServiceProtocols() : array
+    public function getServiceProtocols(): array
     {
         return $this->request('getServiceProtocols');
     }

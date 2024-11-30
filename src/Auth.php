@@ -1,10 +1,8 @@
-<?php 
+<?php
 
 namespace PHPTv;
 
-class Auth 
+class Auth
 {
     use ClientAwareTrait;
-
-    
 }

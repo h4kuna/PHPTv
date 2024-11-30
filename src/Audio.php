@@ -1,12 +1,12 @@
-<?php 
+<?php
 
 namespace PHPTv;
 
 class Audio extends Repository
 {
     /**
-     * The current used endpoint string 
-     * 
+     * The current used endpoint string
+     *
      * @var string
      */
     protected $tvApiEndpoint = 'audio';
@@ -14,7 +14,7 @@ class Audio extends Repository
     /**
      * Get information about the volume
      */
-    public function getVolumeInformation() : array
+    public function getVolumeInformation(): array
     {
         return $this->request('getVolumeInformation')[0] ?? [];
     }
@@ -24,9 +24,11 @@ class Audio extends Repository
      */
     public function setAudioVolume(string $volume, string $target = 'speaker')
     {
-        return $this->request('setAudioVolume', [[
-            'volume' => $volume, 
-            'target' => $target
-        ]]);
-    } 
+        return $this->request('setAudioVolume', [
+            [
+                'volume' => $volume,
+                'target' => $target,
+            ],
+        ]);
+    }
 }
