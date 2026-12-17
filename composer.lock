@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "5c6c51c3bcf0ea14308cb659ff20a832",
+    "content-hash": "84367ec8ce784d7c5da86d7a99c6b648",
     "packages": [
         {
             "name": "amphp/amp",
@@ -6432,7 +6432,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-07-05T06:31:06+00:00"
+            "time": "2026-07-05T06:31:06+00:00",
+            "published-time": "2026-07-05T06:31:19+00:00"
         },
         {
             "name": "phpstan/phpstan-strict-rules",
@@ -8093,5 +8094,5 @@
         "ext-readline": "*"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }
