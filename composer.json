@@ -37,7 +37,7 @@
 		"cs": "vendor/bin/phpcs",
 		"test": "vendor/bin/phpunit",
 		"cs-fix": "vendor/bin/phpcbf",
-		"qa": ["@cs", "@stan"],
+		"qa": ["@composer audit", "@test", "@cs", "@stan"],
 		"build": "vendor/bin/box compile"
 	},
 	"config": {
