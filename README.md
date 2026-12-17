@@ -1,4 +1,4 @@
-<p align="center"><a href="https://github.com/mario-deluna/phptv/" target="_blank">
+<p align="center"><a href="https://github.com/h4kuna/PHPTv/" target="_blank">
     <img width="100px" src="https://user-images.githubusercontent.com/956212/28140686-a732b15c-6759-11e7-81ed-5a7968ff1e14.png">
 </a></p>
 
@@ -6,10 +6,12 @@
 
 A Command-Line Remote control for Sony Bravia Android TV written in PHP.
 
+Maintained fork of [mario-deluna/PHPTv](https://github.com/mario-deluna/PHPTv), published as `h4kuna/phptv` since 2.0.
+
 It was one of those evenings where I could not find the fu****g remote for my TV. So instead of doing the work I'm supposed to do. I decided to procrastinate by writing this little program that allows you to control your Sony Android TV over the command line.  
 
-[![license](https://img.shields.io/github/license/mario-deluna/phptv.svg)]()
-[![GitHub release](https://img.shields.io/github/release/mario-deluna/phptv.svg)]()
+[![license](https://img.shields.io/github/license/h4kuna/phptv.svg)]()
+[![GitHub release](https://img.shields.io/github/release/h4kuna/phptv.svg)]()
 
 ## ❓❓❓
 
@@ -20,7 +22,7 @@ It was one of those evenings where I could not find the fu****g remote for my TV
 If you are using composer you can make use of global packages.
 
 ```sh
-$ composer global require mario-deluna/phptv
+$ composer global require h4kuna/phptv
 ```
 
 Make sure that you have exported the vendors bin path:
@@ -32,7 +34,7 @@ $ export PATH="$PATH:$HOME/.composer/vendor/bin"
 You can also just download and use the prebuild `.phar`.
 
 ```sh
-$ wget https://github.com/mario-deluna/PHPTv/blob/v1.0.1/phptv.phar?raw=true -O phptv.phar
+$ wget https://github.com/h4kuna/PHPTv/releases/latest/download/phptv.phar -O phptv.phar
 ```
 
 And if you trust me, add it to your bin dir.
@@ -107,8 +109,9 @@ This is an absolute "just for fun" and "because I can" project. You will be off 
 ## Credits
 
 - [Mario Döring](https://github.com/mario-deluna)
-- [All Contributors](https://github.com/mario-deluna/PHPTv/contributors)
+- [Milan Matějček](https://github.com/h4kuna)
+- [All Contributors](https://github.com/h4kuna/PHPTv/contributors)
 
 ## License
 
-The MIT License (MIT). Please see [License File](https://github.com/mario-deluna/PHPTv/blob/master/LICENSE) for more information.
+The MIT License (MIT). Please see [License File](LICENSE) for more information.
